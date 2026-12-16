@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50844b384283e4233a8989514f93b288, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StackPop.Runtime::StackPop.GameBalanceConfig
+  turretPosition: {x: 0, y: 0.55}
+  dangerRadius: 1.65
+  spawnRadiusX: 3.65
+  spawnRadiusTop: 5.65
+  spawnRadiusBottom: 3.85
+  fireCooldown: 0.085
+  projectileSpeed: 23
+  turretTurnSpeed: 30
+  recoilDistance: 0.14
+  recoilRecoverySpeed: 16
+  discVerticalStep: 0.23
+  maxTowerHeight: 12
+  penaltySpeedMultiplier: 1.18
+  maxTowerSpeedMultiplier: 2.2
+  towerHitRadius: 0.74
+  maxShields: 3
+  empKnockbackDistance: 2.65
+  feverPopsRequired: 14
+  feverPopLayersPerTower: 2
+  feverWrongColorDrain: 3
+  chillSlowFactor: 0.38
+  chillDurationSeconds: 3.6
+  bombBlastRadius: 3.25
+  coinsPerTowerCollapse: 1
+  coinsPerBossDefeat: 12
+  coinsPerFeverBurst: 4
+  bossScale: 1.18
+  bossSpeedFactor: 0.62
+  speedsterSpeedFactor: 1.36
+  baseLayerPopScore: 100
+  towerCollapseBonusPerLayer: 150
+  bossBonusScore: 1200
+  comboWindowSeconds: 2.6
+  maxComboMultiplier: 25
+  popShakeIntensity: 0.055
+  collapseShakeIntensity: 0.14
+  penaltyShakeIntensity: 0.11
+  empShakeIntensity: 0.26
+  feverShakeIntensity: 0.22
+  collapseHitStopDuration: 0.028

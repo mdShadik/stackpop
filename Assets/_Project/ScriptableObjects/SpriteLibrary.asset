@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b91734e8451f2495c8cc43e2554bc46b, type: 3}
+  m_Name: SpriteLibrary
+  m_EditorClassIdentifier: StackPop.Runtime::StackPop.SpriteLibrary
+  fontBlack: {fileID: 12800000, guid: f8b44945df51a459194b75141e587408, type: 3}
+  fontBold: {fileID: 12800000, guid: 9284d264c9bb2450cbf17a029f13b2db, type: 3}
+  fontMedium: {fileID: 12800000, guid: 25a28b1d4dc9543238ad176a7f15497c, type: 3}
+  discRed: {fileID: 21300000, guid: db8a8961e8a944b35a4fc14b283b6761, type: 3}
+  discBlue: {fileID: 21300000, guid: adda3b5f0e2fc4f1bab46de066d5dfde, type: 3}
+  discYellow: {fileID: 21300000, guid: 07aab64e42f284480af1a09dfe0f4bc8, type: 3}
+  discGreen: {fileID: 21300000, guid: 81d3995770f444efdb18a390562346ac, type: 3}
+  armorOverlay: {fileID: 21300000, guid: e7908c1c6293d4bbf8b0dcd57e82eda3, type: 3}
+  armorCrackOverlay: {fileID: 21300000, guid: 0cc4a6c6c082240aaa8470bffc2da258, type: 3}
+  iceOverlay: {fileID: 21300000, guid: 1b3aac65e061841349f20e1f7ad080d8, type: 3}
+  bombOverlay: {fileID: 21300000, guid: 094ab798dbee74f2593b30c410a847e1, type: 3}
+  bossCrown: {fileID: 21300000, guid: 98530508191ce480a97d4dc439a823db, type: 3}
+  shadow: {fileID: 21300000, guid: 1441d12cf1cb741f6ae5ae42a59e1857, type: 3}
+  turretBase: {fileID: 21300000, guid: 03e58ca7ce4c34839908af6d4c6b6cd0, type: 3}
+  turretBarrel: {fileID: 21300000, guid: 1b17f1b3f091b43e990b61f55beb8b06, type: 3}
+  turretBarrelGlow: {fileID: 21300000, guid: cc38dca2cb2794caf852f0960623b421, type: 3}
+  muzzleFlash: {fileID: 21300000, guid: af3ceb409897d4b11a1cb5d01da7f1f6, type: 3}
+  dashedRing: {fileID: 21300000, guid: 150f4de0f4e9c435ba1f6b1c26d478e2, type: 3}
+  targetReticle: {fileID: 21300000, guid: 65848f503a4524748b042ad44cbfa7b6, type: 3}
+  arenaGridTile: {fileID: 21300000, guid: dabebfcc24f81406fbf4374ac968831f, type: 3}
+  studioVignette: {fileID: 21300000, guid: 04f5fb2bb643b4ac09185379f0f80890, type: 3}
+  ambientMote: {fileID: 21300000, guid: 6e8043b7ba6d14475a2943eeb4cf2618, type: 3}
+  projectileOrb: {fileID: 21300000, guid: 1244649f6a1fd4d5f8669bac39ff6a91, type: 3}
+  popRing: {fileID: 21300000, guid: 707ecb1b698864cfabcb175d98b726e1, type: 3}
+  splashDroplet: {fileID: 21300000, guid: 7b2e2fbe1996047479587f7641d769e6, type: 3}
+  edgeChevron: {fileID: 21300000, guid: ec13d80956f7149468e59045f7941f2d, type: 3}
+  arcadeBtnBase: {fileID: 21300000, guid: 8f5bc8d04ed9a4b8b959b1b54b457a68, type: 3}
+  arcadeBtnCap: {fileID: 21300000, guid: 3526dac19613f462f8ec0162d2fc8ca4, type: 3}
+  softGlow: {fileID: 21300000, guid: d7b21c25627524543b1136a4c9303265, type: 3}
+  uiPill: {fileID: 21300000, guid: e429b8b0dbb1640b485eb4db7812da81, type: 3}
+  uiPill3D: {fileID: 21300000, guid: 9b9a26136f0564cdfbacbd0aca9d324e, type: 3}
+  heartFull: {fileID: 21300000, guid: a2b1d0c93ffad4cabaceb6b87c1e5878, type: 3}
+  heartEmpty: {fileID: 21300000, guid: 2b15adbee70ba4a79bdfcaa1beef1aa4, type: 3}
+  roundedCard: {fileID: 21300000, guid: e638e3c5d0e2041808691e8afc1cb56a, type: 3}
+  circle: {fileID: 21300000, guid: fd4c863d3d9b548d4908b359db63e65f, type: 3}
+  bubbleOrb: {fileID: 21300000, guid: 260943075c1b04550a57900dbfcf7d92, type: 3}
+  star3D: {fileID: 21300000, guid: 96693fce6e4214fa1b880579fd1cca8f, type: 3}
+  star3DEmpty: {fileID: 21300000, guid: b2ff9cdb20a6d4316a44b526da338eea, type: 3}
+  sagaMapBg: {fileID: 21300000, guid: 00c75a01608c94d95a4ec6705c46166d, type: 3}
+  glassCardDark: {fileID: 21300000, guid: 96e6d5769a32641b6a5a8f3f937a6332, type: 3}
+  glassRowDark: {fileID: 21300000, guid: 65a02e7c340b74d52b0da8b9ae0406e9, type: 3}
+  glassPillDark: {fileID: 21300000, guid: a3699fa537c364127966d12d1b90803c, type: 3}
+  glassIconBox: {fileID: 21300000, guid: 6fab7eb9653c34d90b083af220bee3e0, type: 3}
+  iconGear: {fileID: 21300000, guid: cfa072d3da3c94a5eb7fc43ae28a3649, type: 3}
+  iconPause: {fileID: 21300000, guid: 168ea31f43ec94ff887923394833b821, type: 3}
+  iconPlay: {fileID: 21300000, guid: 574caf736875c48c09bd22fe3d7f0b80, type: 3}
+  iconRestart: {fileID: 21300000, guid: ab836315b8fda4145a6416f27fcbaa3f, type: 3}
+  iconHome: {fileID: 21300000, guid: fcad922c98b3c4ef5abff231e69431a3, type: 3}
+  iconSound: {fileID: 21300000, guid: 1f2ddf792eda547b8943cd188e0fc0b7, type: 3}
+  iconMusic: {fileID: 21300000, guid: 16438349f89b1434da24b6be734d2789, type: 3}
+  iconVibrate: {fileID: 21300000, guid: 11cbcd1ce87594f1f87d57c02fe94025, type: 3}
+  iconShapes: {fileID: 21300000, guid: a3f50423febb840d99492cf75d4a413e, type: 3}
+  iconBolt: {fileID: 21300000, guid: 672de01a5a0204fab99ec2c42ca07815, type: 3}
+  iconTrophy: {fileID: 21300000, guid: ccc5b05f574294e109681175b0776255, type: 3}
+  iconClose: {fileID: 21300000, guid: 0382b8492aca54b87aa534bc8fc89bfd, type: 3}
+  iconShop: {fileID: 21300000, guid: 84ef2fa90838a4825a27e47ec5982ec8, type: 3}
+  iconCoin: {fileID: 21300000, guid: cf5553a9ea5404ebf8700da582805755, type: 3}
+  iconChart: {fileID: 21300000, guid: 21b5d6a01ce8048bbb4939d6acbfdb84, type: 3}
+  iconCheck: {fileID: 21300000, guid: c9e8cc32966a94687a8b263ebb2350ff, type: 3}
+  iconStar: {fileID: 21300000, guid: d2fa7f5bb11974d168bbc5640eafdc09, type: 3}
+  iconInfinity: {fileID: 21300000, guid: 34cae1ac0eb1f45ea840d01e51a481cb, type: 3}
+  iconFlame: {fileID: 21300000, guid: a745c6365b6474d14af2fcc43db74259, type: 3}
+  iconSnowflake: {fileID: 21300000, guid: eae0e3c0cb3314ca88d3c67994cc2493, type: 3}
+  iconCrosshair: {fileID: 21300000, guid: 6b654b55d358e448f82610fb1be802b2, type: 3}
+  iconExplosion: {fileID: 21300000, guid: b4e7ef1acd63246da831664000d7134d, type: 3}
+  iconPrism: {fileID: 21300000, guid: ae35315bb561a4bcd900d21eeb23e3a9, type: 3}
+  iconMap: {fileID: 21300000, guid: 3634490c99fdc4b88be1a252fad424d9, type: 3}
+  iconShield: {fileID: 21300000, guid: 61c534aff29b649be9ccae5c4be82876, type: 3}
+  iconBadge: {fileID: 21300000, guid: de804d61460ed4dfba7a1635873aa266, type: 3}
+  iconVideoAd: {fileID: 21300000, guid: 01891857d28ff41a19d83aebdb23ff0e, type: 3}
+  iconNoAds: {fileID: 21300000, guid: 10dd5c30f31bb477e8dae4f7d735cd00, type: 3}
+  themePreviews:
+  - {fileID: 21300000, guid: 4526c6f46c616488cb90c076d60661f2, type: 3}
+  - {fileID: 21300000, guid: e644d4fa8959f4251a40ff1356c1c47b, type: 3}
+  - {fileID: 21300000, guid: f5feba1e020f94e7d84c47f6633069f1, type: 3}
+  - {fileID: 21300000, guid: 4f63e3b16d75b481bbc8f80587cb3798, type: 3}
+  - {fileID: 21300000, guid: f89d101f952ce4f38b23fda4580a401a, type: 3}
+  - {fileID: 21300000, guid: ec15f552ec27f46f7abc4b46171f7cdb, type: 3}
+  - {fileID: 21300000, guid: 750ec8032d71c41ee81ba598048d271b, type: 3}
+  - {fileID: 21300000, guid: 1b5d0688f751a42d6912069f01d26514, type: 3}
+  - {fileID: 21300000, guid: 9c75afcb1bdb6485b810858bd05f1c91, type: 3}
+  - {fileID: 21300000, guid: 921de9b9db56a430f8a55456ac57aea6, type: 3}
+  skinPreviews:
+  - {fileID: 21300000, guid: 5aa365d23ae7c4380888bc4b5b0549b1, type: 3}
+  - {fileID: 21300000, guid: 227ac6a29a28b4ae08a7e989477d2b85, type: 3}
+  - {fileID: 21300000, guid: 2c853ca008d0a4b74aec36cfa6fd1712, type: 3}
+  - {fileID: 21300000, guid: 3b5bbcbbe47cb4c2dae78746253c5565, type: 3}
+  - {fileID: 21300000, guid: 5a23ad8c3b713431fbd02f78dba38250, type: 3}
+  - {fileID: 21300000, guid: ceb278cfb2dfb40d08843aa4bf816f0d, type: 3}
+  - {fileID: 21300000, guid: 9c5778dcfa68242b5956c2ec3a16730a, type: 3}
+  - {fileID: 21300000, guid: 511ebb49f58bd486c94ba4eddf313e4b, type: 3}
+  - {fileID: 21300000, guid: b19f9488549014f85966660f83028098, type: 3}
+  - {fileID: 21300000, guid: d52b3195bbefb4ea6a61958bd5400880, type: 3}

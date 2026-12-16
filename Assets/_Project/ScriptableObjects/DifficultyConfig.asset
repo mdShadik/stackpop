@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8039443996a7a4b5389ef80d8495279f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StackPop.Runtime::StackPop.DifficultyConfig
+  towersPerWaveBase: 4
+  towersPerWaveIncrement: 2
+  greenUnlockWave: 3
+  bossWaveInterval: 3
+  baseSpawnInterval: 3.4
+  minSpawnInterval: 1.25
+  spawnIntervalDecayPerWave: 0.22
+  maxSimultaneousTowersBase: 2
+  maxSimultaneousTowersCap: 6
+  baseMoveSpeed: 0.34
+  speedIncreasePerWave: 0.055
+  maxBaseMoveSpeed: 0.86
+  baseMinHeight: 2
+  baseMaxHeight: 3
+  bossMinHeight: 8
+  bossMaxHeight: 10
+  chillUnlockWave: 2
+  bombUnlockWave: 3
+  armorUnlockWave: 4
+  speedsterUnlockWave: 5
+  adjacentSameColorChance: 0.2

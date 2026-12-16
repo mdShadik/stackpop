@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 794edc9ca3dd540ad917804a7d988031, type: 3}
+  m_Name: MonetizationConfig
+  m_EditorClassIdentifier: StackPop.Runtime::StackPop.MonetizationConfig
+  useTestAds: 1
+  androidTestAppId: ca-app-pub-3940256099942544~3347511713
+  androidTestRewardedId: ca-app-pub-3940256099942544/5224354917
+  androidTestInterstitialId: ca-app-pub-3940256099942544/1033173712
+  androidProdAppId: ca-app-pub-7237545349255079~1461491445
+  androidProdRewardedId: ca-app-pub-7237545349255079/3877745104
+  androidProdInterstitialId: ca-app-pub-7237545349255079/1616569961
+  minLevelForInterstitials: 3
+  interstitialEveryNRuns: 3
+  interstitialCooldownSeconds: 90
+  shopFreeCoinsReward: 150
+  shopFreeCoinsCooldownSeconds: 45
+  maxAdRevivesPerRun: 1
+  simulatedTestAdSeconds: 3

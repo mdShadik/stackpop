@@ -1,0 +1,30 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+.utmp/
+
+# Android Release Keystores & secrets (NEVER commit!)
+Keystores/
+*.keystore
+*.jks
+*.p12
+
+# IDE & OS files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+.DS_Store
+
+# Next.js website build artifacts
+website/node_modules/
+website/.next/
+website/out/
